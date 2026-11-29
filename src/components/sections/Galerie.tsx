@@ -32,6 +32,16 @@ import g2026_11_7 from "@/assets/galerie-2026-11-7.jpg.asset.json";
 import g2026_11_8 from "@/assets/galerie-2026-11-8.jpg.asset.json";
 import g2026_11_9 from "@/assets/galerie-2026-11-9.jpg.asset.json";
 import g2026_11_10 from "@/assets/galerie-2026-11-10.jpg.asset.json";
+import g2026_11_22_1 from "@/assets/galerie-2026-11-22-1.jpg.asset.json";
+import g2026_11_22_2 from "@/assets/galerie-2026-11-22-2.jpg.asset.json";
+import g2026_11_22_3 from "@/assets/galerie-2026-11-22-3.jpg.asset.json";
+import g2026_11_22_4 from "@/assets/galerie-2026-11-22-4.jpg.asset.json";
+import g2026_11_22_5 from "@/assets/galerie-2026-11-22-5.jpg.asset.json";
+import g2026_11_22_6 from "@/assets/galerie-2026-11-22-6.jpg.asset.json";
+import g2026_11_22_7 from "@/assets/galerie-2026-11-22-7.jpg.asset.json";
+import g2026_11_22_8 from "@/assets/galerie-2026-11-22-8.jpg.asset.json";
+import g2026_11_22_9 from "@/assets/galerie-2026-11-22-9.jpg.asset.json";
+import g2026_11_22_10 from "@/assets/galerie-2026-11-22-10.jpg.asset.json";
 
 /**
  * TOATE imaginile galeriei sunt definite aici, într-un singur array.
@@ -39,6 +49,16 @@ import g2026_11_10 from "@/assets/galerie-2026-11-10.jpg.asset.json";
  * (fișierele stau în folderul public/: galerie-1.jpg … galerie-8.jpg).
  */
 const galleryImages = [
+  { src: g2026_11_22_1.url, alt: "Femeie în ie tradițională lângă o masă cu bucate și mere proaspete" },
+  { src: g2026_11_22_2.url, alt: "Stand cu nectar de cătină, siropuri, dulceață și plante uscate" },
+  { src: g2026_11_22_3.url, alt: "Roți de brânză așezate pentru vânzare" },
+  { src: g2026_11_22_4.url, alt: "Costum popular cu ie brodată și catrință asortată" },
+  { src: g2026_11_22_5.url, alt: "Stand cu haine din lână împâslită, eșarfe și berete" },
+  { src: g2026_11_22_6.url, alt: "Bărbat și copil admirând jucării din lemn și păpuși textile" },
+  { src: g2026_11_22_7.url, alt: "Vizitatori pe aleea aglomerată a târgului" },
+  { src: g2026_11_22_8.url, alt: "Două femei pregătesc aluatul la un stand de bucate" },
+  { src: g2026_11_22_9.url, alt: "Carne, ceapă roșie și ardei la grătar" },
+  { src: g2026_11_22_10.url, alt: "Lumânări artizanale și săpunuri naturale" },
   { src: g2026_11_1.url, alt: "Meșter în cojoc de lână cântând la fluier" },
   { src: g2026_11_2.url, alt: "Sarmale aburinde într-o tavă rotundă" },
   { src: g2026_11_3.url, alt: "Carne rumenită la grătar" },
