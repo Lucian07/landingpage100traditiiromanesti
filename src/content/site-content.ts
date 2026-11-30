@@ -30,7 +30,7 @@ export const siteContent = {
     titlu: "Târg de Crăciun",
     subtitlu: "18–20 decembrie 2026 · Muzeul Național al Țăranului Român, București",
     paragraf:
-      "Trei zile de Crăciun cu meșteri populari, turtă dulce, colinde și bucate tradiționale românești, în curtea Muzeului Național al Țăranului Român.",
+      "Trei zile în pregătirea Crăciunului cu meșteri populari, turtă dulce, colinde și bucate tradiționale românești, în curtea Muzeului Național al Țăranului Român.",
     butonPrimar: "Vezi atracțiile",
     butonSecundar: "Cum ajungi",
     micro: {
