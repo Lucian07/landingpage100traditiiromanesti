@@ -15,3 +15,5 @@
 - [x] Logo real în header/footer + favicon din logo
 - [x] Locație: cele trei intrări (Monetăriei 3, Ion Mihalache, Kiseleff 3),
       program 10:00–19:00, intrare liberă; eliminate metrou/autobuz/parcare
+- [x] Hero: fâșia de jos arată doar cele 4 turte dulci de pe afiș, fără text și
+      fără crenguțe/umbre; verificate la 390, 768, 1052 și 1440 px.

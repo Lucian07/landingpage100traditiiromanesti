@@ -1,5 +1,5 @@
 import { CalendarDays, Clock, Store } from "lucide-react";
-import bandaFoto from "@/assets/turta-dulce-craciun.jpg.asset.json";
+import bandaFoto from "@/assets/turta-dulce-craciun-band.jpg.asset.json";
 import { siteContent } from "@/content/site-content";
 import { CALENDAR_HREF } from "@/lib/calendar";
 
@@ -170,14 +170,10 @@ export function Hero() {
       <div className="relative z-10 h-[132px] w-full shrink-0 md:h-[150px]">
         <img
           src={bandaFoto.url}
-          alt="Turtă dulce decorată de Crăciun, cu crenguțe de brad și bobițe roșii"
+          alt="Patru turte dulci decorate de Crăciun: omuleț, cap de Moș Crăciun, figurină cu mustață și clopoțel"
           width={1920}
           height={576}
-          className="h-full w-full object-cover object-[75%_45%]"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-crem via-crem/25 to-crem"
+          className="h-full w-full object-cover object-center"
         />
       </div>
 
