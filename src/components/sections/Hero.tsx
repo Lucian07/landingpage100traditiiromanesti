@@ -1,5 +1,5 @@
 import { CalendarDays, Clock, Store } from "lucide-react";
-import bandaFoto from "@/assets/galerie-2026-1.jpg.asset.json";
+import bandaFoto from "@/assets/turta-dulce-craciun.jpg.asset.json";
 import { siteContent } from "@/content/site-content";
 import { CALENDAR_HREF } from "@/lib/calendar";
 
@@ -31,27 +31,13 @@ function ColtOrnament({ className = "" }: { className?: string }) {
 }
 
 const iconiteFolclorice = [
-  {
-    label: "Meșteri populari",
-    path: (
-      <>
-        <path d="M14 2 L17 9 L24 6 L21 13 L26 14 L21 15 L24 22 L17 19 L14 26 L11 19 L4 22 L7 15 L2 14 L7 13 L4 6 L11 9 Z" />
-      </>
-    ),
-  },
-  {
-    label: "Produse tradiționale",
-    path: <path d="M14 2 L26 14 L14 26 L2 14 Z M14 8 L20 14 L14 20 L8 14 Z" />,
-  },
-  {
-    label: "Ateliere pentru toți",
-    path: <path d="M4 4 L14 12 L24 4 L16 14 L24 24 L14 16 L4 24 L12 14 Z" />,
-  },
-  {
-    label: "Tradiții autentice",
-    path: <path d="M14 2 C18 8 18 12 14 26 C10 12 10 8 14 2 Z M14 10 L21 7 M14 15 L7 12 M14 20 L21 17" />,
-  },
+  { label: "Turtă dulce", path: <path d="M14 3 a4 4 0 1 1 0 8 a4 4 0 1 1 0-8 Z M6 12 H22 L19 16 H17 L19 25 H15 L14 20 L13 25 H9 L11 16 H9 Z" /> },
+  { label: "Colinde", path: <path d="M14 2 C9 6 7 12 7 19 H21 C21 12 19 6 14 2 Z M4 21 H24 V23 H4 Z M12 24 a2 2 0 0 0 4 0 Z" /> },
+  { label: "Meșteri populari", path: <path d="M14 2 L17 9 L24 6 L21 13 L26 14 L21 15 L24 22 L17 19 L14 26 L11 19 L4 22 L7 15 L2 14 L7 13 L4 6 L11 9 Z" /> },
+  { label: "Bradul de Crăciun", path: <path d="M14 2 L20 10 H17 L22 17 H18 L24 23 H4 L10 17 H6 L11 10 H8 Z M12 23 H16 V27 H12 Z" /> },
 ];
+
+const parteneri = ["rtv România", "Asociația Kogaion 115", "Radio DA"];
 
 const icsHref = CALENDAR_HREF;
 
@@ -98,7 +84,7 @@ export function Hero() {
         <p className="mb-4 font-serif text-sm font-semibold text-carbune sm:text-lg">Târgul 100 de Tradiții Românești</p>
         <h1 className="section-title max-w-full text-carbune">
           <span className="block text-2xl sm:text-4xl">Târg de</span>
-          <span className="block text-3xl leading-tight font-black text-brand sm:text-5xl md:text-6xl">Sfântul Andrei</span>
+          <span className="block text-3xl leading-tight font-black text-brand sm:text-5xl md:text-6xl">Crăciun</span>
         </h1>
         <p className="mt-4 max-w-lg text-sm leading-relaxed text-carbune sm:text-base">{siteContent.hero.paragraf}</p>
 
@@ -134,9 +120,9 @@ export function Hero() {
               <CalendarDays className="h-5 w-5 shrink-0 text-brand sm:h-6 sm:w-6" aria-hidden="true" />
               <div className="min-w-0">
                 <p className="whitespace-nowrap font-serif text-2xl leading-none font-bold text-carbune sm:text-3xl">
-                   27 – 29
+                  18 – 20
                 </p>
-                <p className="eyebrow mt-1 whitespace-nowrap text-[10px] sm:text-xs">Noiembrie 2026</p>
+                <p className="eyebrow mt-1 whitespace-nowrap text-[10px] sm:text-xs">Decembrie 2026</p>
               </div>
             </div>
             <span aria-hidden="true" className="h-px w-12 bg-ocru/60 sm:h-auto sm:w-px" />
@@ -184,10 +170,10 @@ export function Hero() {
       <div className="relative z-10 h-[132px] w-full shrink-0 md:h-[150px]">
         <img
           src={bandaFoto.url}
-          alt="Broderie populară românească lucrată manual"
+          alt="Turtă dulce decorată de Crăciun, cu crenguțe de brad și bobițe roșii"
           width={1920}
           height={576}
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover object-[75%_45%]"
         />
         <div
           aria-hidden="true"
@@ -222,6 +208,15 @@ export function Hero() {
             </li>
           ))}
         </ul>
+        <p className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs font-semibold text-carbune/80">
+          <span className="eyebrow text-[0.6rem]">Parteneri</span>
+          {parteneri.map((nume) => (
+            <span key={nume} className="flex items-center gap-3">
+              <span aria-hidden="true" className="h-1 w-1 rotate-45 bg-ocru" />
+              {nume}
+            </span>
+          ))}
+        </p>
       </div>
 
       {/* Bandă ondulată */}
