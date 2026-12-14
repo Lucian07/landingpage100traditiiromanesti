@@ -17,3 +17,4 @@
       program 10:00–19:00, intrare liberă; eliminate metrou/autobuz/parcare
 - [x] Hero: fâșia de jos arată doar cele 4 turte dulci de pe afiș, fără text și
       fără crenguțe/umbre; verificate la 390, 768, 1052 și 1440 px.
+- [x] Galerie: poza nouă de la standul de bucate cu ghirlande de brad, așezată prima în galerie.

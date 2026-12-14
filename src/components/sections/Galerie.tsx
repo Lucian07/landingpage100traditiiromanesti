@@ -42,6 +42,7 @@ import g2026_11_22_7 from "@/assets/galerie-2026-11-22-7.jpg.asset.json";
 import g2026_11_22_8 from "@/assets/galerie-2026-11-22-8.jpg.asset.json";
 import g2026_11_22_9 from "@/assets/galerie-2026-11-22-9.jpg.asset.json";
 import g2026_11_22_10 from "@/assets/galerie-2026-11-22-10.jpg.asset.json";
+import g2026_12_14_1 from "@/assets/galerie-2026-12-14-1.jpg.asset.json";
 
 /**
  * TOATE imaginile galeriei sunt definite aici, într-un singur array.
@@ -49,6 +50,7 @@ import g2026_11_22_10 from "@/assets/galerie-2026-11-22-10.jpg.asset.json";
  * (fișierele stau în folderul public/: galerie-1.jpg … galerie-8.jpg).
  */
 const galleryImages = [
+  { src: g2026_12_14_1.url, alt: "Stand de bucate calde decorat cu ghirlande de brad și globuri roșii, cu cuptor tradițional din lut în fundal" },
   { src: g2026_11_22_1.url, alt: "Femeie în ie tradițională lângă o masă cu bucate și mere proaspete" },
   { src: g2026_11_22_2.url, alt: "Stand cu nectar de cătină, siropuri, dulceață și plante uscate" },
   { src: g2026_11_22_3.url, alt: "Roți de brânză așezate pentru vânzare" },
