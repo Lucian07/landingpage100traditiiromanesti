@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Galerie: 9 poze din 15 decembrie, primele în ordinea trimiterii; ordinea și deschiderea verificate în pagină.
+
 - [x] Galerie: 10 poze noi (22 noiembrie), așezate primele, în ordine cronologică stânga→dreapta.
 - [x] Galerie: 10 poze noi de la ultimul târg, așezate primele, în ordine cronologică stânga→dreapta.
 - [x] Actualizare Festivalul Plăcintelor: prima pagină, imagine, 13–15 noiembrie 2026, 10:00–18:00 și calendar verificat.

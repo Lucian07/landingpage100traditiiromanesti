@@ -43,6 +43,15 @@ import g2026_11_22_8 from "@/assets/galerie-2026-11-22-8.jpg.asset.json";
 import g2026_11_22_9 from "@/assets/galerie-2026-11-22-9.jpg.asset.json";
 import g2026_11_22_10 from "@/assets/galerie-2026-11-22-10.jpg.asset.json";
 import g2026_12_14_1 from "@/assets/galerie-2026-12-14-1.jpg.asset.json";
+import g2026_12_15_1 from "@/assets/galerie-2026-12-15-1.jpg.asset.json";
+import g2026_12_15_2 from "@/assets/galerie-2026-12-15-2.jpg.asset.json";
+import g2026_12_15_3 from "@/assets/galerie-2026-12-15-3.jpg.asset.json";
+import g2026_12_15_4 from "@/assets/galerie-2026-12-15-4.jpg.asset.json";
+import g2026_12_15_5 from "@/assets/galerie-2026-12-15-5.jpg.asset.json";
+import g2026_12_15_6 from "@/assets/galerie-2026-12-15-6.jpg.asset.json";
+import g2026_12_15_7 from "@/assets/galerie-2026-12-15-7.jpg.asset.json";
+import g2026_12_15_8 from "@/assets/galerie-2026-12-15-8.jpg.asset.json";
+import g2026_12_15_9 from "@/assets/galerie-2026-12-15-9.jpg.asset.json";
 
 /**
  * TOATE imaginile galeriei sunt definite aici, într-un singur array.
@@ -50,6 +59,15 @@ import g2026_12_14_1 from "@/assets/galerie-2026-12-14-1.jpg.asset.json";
  * (fișierele stau în folderul public/: galerie-1.jpg … galerie-8.jpg).
  */
 const galleryImages = [
+  { src: g2026_12_15_1.url, alt: "Globuri de Crăciun din lână, colorate și decorate manual" },
+  { src: g2026_12_15_2.url, alt: "Aranjamente de Crăciun cu flori, crenguțe de brad și decorațiuni festive" },
+  { src: g2026_12_15_3.url, alt: "Cruci pictate manual și ornamente cu motive tradiționale" },
+  { src: g2026_12_15_4.url, alt: "Platouri și cești din ceramică artizanală" },
+  { src: g2026_12_15_5.url, alt: "Borcane cu zarzavat, bulion și murături la standul producătorilor" },
+  { src: g2026_12_15_6.url, alt: "Decorațiune suspendată în formă de înger, cu mărgele colorate și clopoței" },
+  { src: g2026_12_15_7.url, alt: "Detaliu cu globuri din lână și chip de Moș Crăciun" },
+  { src: g2026_12_15_8.url, alt: "Rulade și prăjituri cu fructe expuse în vitrina târgului" },
+  { src: g2026_12_15_9.url, alt: "Ie cu broderie neagră și vestă tradițională cu motive florale" },
   { src: g2026_12_14_1.url, alt: "Stand de bucate calde decorat cu ghirlande de brad și globuri roșii, cu cuptor tradițional din lut în fundal" },
   { src: g2026_11_22_1.url, alt: "Femeie în ie tradițională lângă o masă cu bucate și mere proaspete" },
   { src: g2026_11_22_2.url, alt: "Stand cu nectar de cătină, siropuri, dulceață și plante uscate" },
